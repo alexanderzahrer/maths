@@ -44,7 +44,7 @@
         /* --- 2. Minimalist Header (Purely Decorative) --- */
         header {
             position: relative;
-            height: clamp(300px, 36vw, 390px);
+            height: clamp(300px, 46vw, 540px);
             width: 100%;
             overflow: hidden;
             display: flex;
@@ -131,7 +131,7 @@
         .about-layout {
             display: flex;
             gap: 3rem;
-            align-items: flex-start;
+            align-items: center;
         }
 
         .about-text {
@@ -139,25 +139,15 @@
         }
         
         .about-text p {
-            margin-top: 0;
+            margin: 0;
             color: #444;
-        }
-
-        .interest-list {
-            list-style: none;
-            padding: 0;
-            margin-top: 1rem;
-        }
-
-        .interest-list li {
-            margin-bottom: 0.5rem;
-            padding-left: 1rem;
-            border-left: 2px solid var(--accent-light);
+            font-size: 1.1rem;
+            text-wrap: pretty;
         }
 
         .profile-pic {
-            width: 160px;
-            height: 160px;
+            width: 220px;
+            height: 220px;
             flex-shrink: 0;
         }
 
@@ -273,8 +263,8 @@
                 gap: 1.5rem;
             }
             .profile-pic {
-                width: 100px;
-                height: 100px;
+                width: 150px;
+                height: 150px;
                 margin-bottom: 1rem;
                 margin-left: auto;  /* Added to center */
                 margin-right: auto; /* Added to center */
@@ -293,7 +283,7 @@
             <!-- Adapted from sascha Mayer, https://www.pexels.com/video/drone-footage-of-snow-capped-mountains-10905810/ (Pexels License). -->
             <video autoplay muted loop playsinline webkit-playsinline poster="mountains.jpg" aria-hidden="true">
                 <source media="(max-width: 700px)" src="mountains-mobile.mp4" type="video/mp4">
-                <source src="mountains-desktop.mp4" type="video/mp4">
+                <source src="mountains-full.mp4" type="video/mp4">
             </video>
             <img class="fallback" src="mountains.jpg" alt="">
         </div>
@@ -313,13 +303,10 @@
             <h2>About Me</h2>
             <div class="about-layout">
                 <div class="about-text">
-                    <p>My mathematical interests revolve around the following subjects:</p>
-                    <ul class="interest-list">
-                        <li><a href="https://ncatlab.org/nlab/show/higher+category+theory">Higher Category Theory</a></li>
-                        <li><a href="https://ncatlab.org/nlab/show/higher+algebra">Higher Algebra</a></li>
-                        <li><a href="https://ncatlab.org/nlab/show/derived+algebraic+geometry">Derived Algebraic Geometry</a></li>
-                        <li><a href="https://ncatlab.org/nlab/show/functorial+quantum+field+theory">Functorial Field Theories</a></li>
-                    </ul>
+                    <p>I am interested in <a href="https://ncatlab.org/nlab/show/higher+category+theory">higher category theory</a>,
+                        <a href="https://ncatlab.org/nlab/show/higher+algebra">higher algebra</a>,
+                        <a href="https://ncatlab.org/nlab/show/derived+algebraic+geometry">derived algebraic geometry</a> and
+                        <a href="https://ncatlab.org/nlab/show/stable+homotopy+theory">stable homotopy theory</a>.</p>
                 </div>
                 
                 <div class="profile-pic">
@@ -342,10 +329,6 @@
         <!-- Seminars Section -->
         <section>
             <h2>Seminars</h2>
-            <p style="margin-bottom: 2rem; color: #555;">
-                Seminars I was involved in organizing:
-            </p>
-            
             <div class="seminar-item">
                 <div class="seminar-title">
                     <strong>Synthetic Seminar:</strong> (October 2024 - March 2025)
